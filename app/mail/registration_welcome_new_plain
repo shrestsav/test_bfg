@@ -1,0 +1,65 @@
+Hey :first_name\n
+\n\n
+Neil here, the CEO of Mailvio & Kyvio. Just wanted to let you know we are super happy that you decided to join Mailvio!\n
+\n
+This email has your Mailvio login and some other very important information. So please carefully read all and follow instructions to get up and running as fast as possible.\n
+\n
+
+Your Mailvio username: :buyer_email\n
+Your Mailvio password: :password\n
+\n
+What is next?\n
+\n1. [DONE] We have created your Mailvio account for you.
+\n2. [IN PROGRESS] - We are setting up your account
+\n*NOTE; Step 2 is automatic but is processed by a queue based on when your purchase came in so at times of big Mailvio promotions this process takes up to 1-2 hours!
+You will receive an additional email when your account setup is completed.
+
+\nOnly start with step 3 AFTER you have received the email that your account setup is completed, please\n
+
+
+\n\n3. You need to access your Mailvio app and explore the platform 
+\na. Go to https://app.mailvio.com/login
+\nb. Click on Access Mailvio
+\nc. There is a questionnaire that’ll be triggered once you are ready to send your very first email campaign. Make sure you are fully honest when answering those questions as they will help us serve you better. - Check our tutorial in case you need further help
+
+\n\nhttps://support.kyvio.com/kb/article/185936/approval-request 
+\n\nYou can now send your first test campaign, but don't start sending full-on just yet!!
+
+\n\n4. Setup DKIM & SPF and other records
+\nThis is super important for the best email deliverability.
+\na. Go to https://app.mailvio.com/login
+\nb. Then go to the Mailvio app by logging in with your username and password
+\nc. Click on your profile name in the top right corner then select Company Profile
+\nd. Go to My Domains then click on Add & Verify a Domain
+\ne. Add your sender email then check for an email that will be sent to your domain to verify it. 
+\nf. Once done, then you will have the option to authenticate your domains as well such as SPF and DKIM. All you have to do is create/add records to your hosting account as instructed on the page.
+\ng. We also recommend adding the Reverse DNS as well as the Tracking and CDN domains to increase deliverability.
+
+\n\nPlease use the resource below to help you get started: 
+\n\nMailvio Manual - click here - https://docs.google.com/document/d/1E-MmnhnwSwDGSzCxF2upvWktSkBSkHysLz5MVkvv8is/edit
+
+\n\n5. All done;
+
+
+\n\nSuggested strategy: 
+
+\n\Step 1: If you are transferring over from a different autoresponder, make sure to
+Clean your list (you can use the built-in list cleanup software or your favorite one) also make sure to NOT import the unsubscribers in order to save your self from Spam complaints. If your list is an older one, make sure to have an expressed Unsubscribe link (as a general suggestion add the unsubscribe link at the top of the email) in order to make it easier for them to unsubscribe instead of marking your emails as spam. If you need recommendation for 3rd-party list cleaning service, please see the resource below:
+
+\n\nBest practices to transfer from one autoresponder to another - click here - https://docs.google.com/presentation/d/1ND-V9QH73tx3jw63dE1dP7O54ElucsnN1yH-Yid72Ec/edit#slide=id.p
+
+\nStep 2: Every other day send a pure value based campaign to your 'active list'. - This should be a standard for your Email Marketing in order to not create fatigued list.
+
+
+\nStep 3: Start building Automations and segments that will help you clean out your list and make it super responsive. The suggested automations are a Welcome sequence, and a Sunset sequence.
+
+
+\n\nIf you have any questions or need help with your email marketing strategy you can always contact us via support - :support_base_url/kb
+
+\n
+Enjoy Mailvio!\n
+\n
+All the best,\n
+Neil Napier & the whole Mailvio Team\n
+\n
+P.S. Make sure to check out the rest of our training - https://support.kyvio.com/kb/article/254886/welcome-to-mailvio \n

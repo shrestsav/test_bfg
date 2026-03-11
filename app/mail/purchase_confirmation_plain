@@ -1,0 +1,23 @@
+Hello :first_name!\n
+\n
+Thank you for purchasing :product_name.\n
+\n
+What is next?\n
+1. :register_link - Click here to register your account</a>\n
+This is a special unique link valid just for your purchase to register your Mailvio account.\n
+Please make sure to watch the full video on the registration page, it contains important information on using Mailvio to the best of its abilities.\n
+\n
+2. After you created your account you can login here: :login_link\n
+\n
+3. Then last but not least: https://www.mailvio.com/onboarding - Click here for our onboarding guide.\n
+The step-by-step instructions on how to configure your account to get emailing ASAP\n
+\n
+Welcome to Mailvio!\n
+We are super excited that you decided to join our family, and we will do all in our power to give you the best possible experience.\n
+As always if you have any questions / doubts / difficulty: https://support.kyvio.com\n
+\n
+Best regards,\n
+Your Mailvio Team\n
+& Neil Napier with Steven van der Peijl\n
+\n
+P.s. Mailvio is a product brought to you by Kyvio.com. The best customer journey platform, (adaptive) funnels, digital products delivery and membership sites.

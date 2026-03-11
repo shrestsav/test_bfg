@@ -1,0 +1,3 @@
+Any needed Devops info / files.
+
+App should be docker based and then a simple deployment to the hosting

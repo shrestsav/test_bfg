@@ -1,0 +1,39 @@
+Hello :first_name :last_name, \n
+ \n
+This is your daily Mailvio Unlimited report email. This email contains very important information about your account stats and how you can \n
+improve you sender stats. \n
+Please remember that good sender stats directly correlate to better ROI on your email marketing, we created this system to be 100% transparent and HELP you do better. \n
+ \n
+Your stats: \n
+Member since: :member_since \n
+Emails delivered in total: :totalemails \n
+ \n
+Yesterday's open rate: :openrateyest% \n
+Your avg open rate: :openrate% \n
+ \n
+Yesterday's spam rate: :spamrateyest% \n
+Your avg spam rate: :spamrate% \n
+ \n
+Yesterday's hard bounce rate: :hardbouncerateyest% \n
+Your avg hard bounce rate: :hardbouncerate% \n
+ \n
+Your account's important notifications: \n
+:messages
+
+Tips to improve your stats \n
+1. Segment your list by creating smart automations. Tag (& untag) users when they click links about certain subjects they find interesting \n
+ \n
+2. Split test your subjects and emails on smaller segments of your list \n
+ \n
+3. Make sure you have DKIM/SPF/DMARC setup! \n
+ \n
+4. Get a private IP \n
+However do realize that with a private IP you will need to do all the warm-up again! https://support.kyvio.com/portal/signin > Click here to open a support ticket to get a private IP. \n
+ \n
+Want more? \n
+https://support.kyvio.com/portal/kb/kyvio/mailvio > Read/view all our Mailvio training \n
+https://support.kyvio.com/portal/signin > Click here to open a support ticket or \n
+https://www.kyvio.com/book-a-call > Click here to book a call with our head of Deliverability. \n
+ \n
+All the best, \n
+Mailvio Team \n

@@ -1,0 +1,27 @@
+Hey :first_name \n
+ \n
+You recently started using Mailvio to send your email campaigns and automation. You are currently in our onboarding period, where we keep a close eye on your account stats to make sure you are getting started on the right foot.\n
+ \n
+Unfortunately our system detected that your hard bounce rate is at: :hardbouncerate%. \n
+ \n
+Hard bounces happen if you are sending emails to email accounts that are no longer valid. This usually happens when sending to old email lists, bad email addresses, scraped email lists, etc. A hard bounce rate is a major factor in your sender reputation. \n
+ \n
+As it stands, your hard bounce rate is too high, and it is essential for you to take immediate action to bring this down. \n
+An acceptable hard bounce rate is under 2%, and a great bounce rate is less than 0.5%. Our email quality agents are also notified and will be in touch soon, \n
+ \n
+You will notice that the amount of credits in your account has been temporarily lowered until this situation under control. \n
+ \n
+How to fix this problem? \n
+1. Use a 3rd party service to completely clean your list (e.g., ZeroBounce) \n
+2. Remove all users who have not been active in last 3 months (opened or clicked an email) \n
+3. Review of the source of your subscribers by one of our email quality experts \n
+ \n
+You can also reach out to us by sending an email to support@kyvio.com \n
+ \n
+Account details: \n
+ Customer name: :first_name :last_name \n
+ Email: :email \n
+ Members since: :member_since \n
+ \n
+Best regards, \n
+Mailvio Team \n

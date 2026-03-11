@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- SQL XML created by WWW SQL Designer, http://code.google.com/p/wwwsqldesigner/ -->
+<!-- Active URL: http://localhost:63342/mailvio/DB%20model/index.html?_ijt=alimv4358chq25ag1gi8g95usq -->
+<sql>
+    <datatypes db="mysql">
+        <group label="Numeric" color="rgb(238,238,170)">
+            <type label="TINYINT" length="0" sql="TINYINT" quote=""/>
+            <type label="SMALLINT" length="0" sql="SMALLINT" quote=""/>
+            <type label="MEDIUMINT" length="0" sql="MEDIUMINT" quote=""/>
+            <type label="INT" length="0" sql="INT" quote=""/>
+            <type label="Integer" length="0" sql="INTEGER" quote=""/>
+            <type label="BIGINT" length="0" sql="BIGINT" quote=""/>
+            <type label="Decimal" length="1" sql="DECIMAL" re="DEC" quote=""/>
+            <type label="Single precision" length="0" sql="FLOAT" quote=""/>
+            <type label="Double precision" length="0" sql="DOUBLE" re="DOUBLE" quote=""/>
+        </group>
+
+        <group label="Character" color="rgb(255,200,200)">
+            <type label="Char" length="1" sql="CHAR" quote="'"/>
+            <type label="Varchar" length="1" sql="VARCHAR" quote="'"/>
+            <type label="Text" length="0" sql="MEDIUMTEXT" re="TEXT" quote="'"/>
+            <type label="Binary" length="1" sql="BINARY" quote="'"/>
+            <type label="Varbinary" length="1" sql="VARBINARY" quote="'"/>
+            <type label="BLOB" length="0" sql="BLOB" re="BLOB" quote="'"/>
+        </group>
+
+        <group label="Date &amp; Time" color="rgb(200,255,200)">
+            <type label="Date" length="0" sql="DATE" quote="'"/>
+            <type label="Time" length="0" sql="TIME" quote="'"/>
+            <type label="Datetime" length="0" sql="DATETIME" quote="'"/>
+            <type label="Year" length="0" sql="YEAR" quote=""/>
+            <type label="Timestamp" length="0" sql="TIMESTAMP" quote="'"/>
+        </group>
+
+        <group label="Miscellaneous" color="rgb(200,200,255)">
+            <type label="ENUM" length="1" sql="ENUM" quote=""/>
+            <type label="SET" length="1" sql="SET" quote=""/>
+            <type label="Bit" length="0" sql="bit" quote=""/>
+        </group>
+    </datatypes><table x="628" y="87" name="users">
+    <row name="id" null="0" autoincrement="1">
+        <datatype>INT(11)</datatype>
+    </row>
+    <row name="email" null="0" autoincrement="0">
+        <datatype>VARCHAR(50)</datatype>
+    </row>
+    <row name="first_name" null="1" autoincrement="0">
+        <datatype>VARCHAR(50)</datatype>
+        <default>NULL</default></row>
+    <row name="last_name" null="1" autoincrement="0">
+        <datatype>VARCHAR(50)</datatype>
+        <default>NULL</default></row>
+    <row name="country" null="1" autoincrement="0">
+        <datatype>VARCHAR(50)</datatype>
+        <default>NULL</default></row>
+    <row name="city" null="1" autoincrement="0">
+        <datatype>VARCHAR(50)</datatype>
+        <default>NULL</default></row>
+    <row name="zip" null="1" autoincrement="0">
+        <datatype>VARCHAR(20)</datatype>
+        <default>NULL</default></row>
+    <row name="auth_key" null="1" autoincrement="0">
+        <datatype>VARCHAR(50)</datatype>
+        <default>NULL</default></row>
+    <row name="private_ip" null="0" autoincrement="0">
+        <datatype>TINYINT(1)</datatype>
+        <default>0</default></row>
+    <row name="created_at" null="0" autoincrement="0">
+        <datatype>TIMESTAMP</datatype>
+    </row>
+    <row name="updated_at" null="1" autoincrement="0">
+        <datatype>TIMESTAMP</datatype>
+        <default>NULL</default></row>
+    <row name="deleted_at" null="1" autoincrement="0">
+        <datatype>TIMESTAMP</datatype>
+        <default>NULL</default></row>
+    <key type="PRIMARY" name="">
+        <part>id</part>
+    </key>
+</table>
+    <table x="854" y="27" name="transactions">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="txn_id" null="0" autoincrement="0">
+            <datatype>VARCHAR(250)</datatype>
+        </row>
+        <row name="type" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <default>1</default><comment>1: purchase 2: refund 3: chargeback 4: subscription</comment>
+        </row>
+        <row name="amount" null="0" autoincrement="0">
+            <datatype>DECIMAL(50)</datatype>
+        </row>
+        <row name="currency" null="0" autoincrement="0">
+            <datatype>VARCHAR(3)</datatype>
+            <default>'USD'</default><comment>3-char currency code</comment>
+        </row>
+        <row name="gateway" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <comment>Payment provider name e.g thrivecart , stripe , paddle etc</comment>
+        </row>
+        <row name="ipn_data" null="0" autoincrement="0">
+            <datatype>MEDIUMTEXT</datatype>
+            <comment>Json with ipn data</comment>
+        </row>
+        <row name="buyer_email" null="1" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>NULL</default></row>
+        <row name="buyer_fname" null="1" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>NULL</default></row>
+        <row name="buyer_lname" null="1" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>NULL</default></row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <row name="updated_at" null="1" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+            <default>NULL</default></row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+        <comment>Table to store payment provider's transaction details</comment>
+    </table>
+    <table x="160" y="680" name="blacklists">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="email" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+        </row>
+        <row name="name" null="1" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>NULL</default></row>
+        <row name="reason" null="1" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>NULL</default></row>
+        <row name="extra" null="1" autoincrement="0">
+            <datatype>MEDIUMTEXT(255)</datatype>
+            <default>NULL</default></row>
+        <row name="ip" null="1" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>NULL</default></row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+        <comment>Blacklisted emails</comment>
+    </table>
+    <table x="1085" y="131" name="email_usage">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="type" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>'total'</default><comment>total | day | week | month </comment>
+        </row>
+        <row name="unique_clicks" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="clickers" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="complaints" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="delivered" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+        </row>
+        <row name="sent" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+        </row>
+        <row name="soft_bounces" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="hard_bounces" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="unique_views" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="viewed" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <row name="updated_at" null="1" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+            <default>NULL</default></row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+        <comment>Table to store email campaign's usage stats</comment>
+    </table>
+    <table x="1275" y="133" name="sms_usage">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="type" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>'total'</default><comment>total | day | week | month</comment>
+        </row>
+        <row name="delivered" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+        </row>
+        <row name="sent" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+        </row>
+        <row name="processing" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="soft_bounces" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="hard_bounces" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="answered" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <row name="updated_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+        <comment>Table to store sms campaign's usage stats</comment>
+    </table>
+    <table x="763" y="448" name="subscriptions">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="user_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="users" row="id" />
+            <comment>FK to users table</comment>
+        </row>
+        <row name="transaction_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="transactions" row="id" />
+            <comment>FK to transactions table</comment>
+        </row>
+        <row name="product_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="products" row="id" />
+            <comment>FK to products</comment>
+        </row>
+        <row name="status" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <default>1</default><comment>0 : off | 1 : on | 2 : paused </comment>
+        </row>
+        <row name="period" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>'lifetime'</default><comment>month | quarter | year | bi-year | lifetime</comment>
+        </row>
+        <row name="amount" null="0" autoincrement="0">
+            <datatype>DECIMAL(50)</datatype>
+        </row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <row name="updated_at" null="1" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+            <default>NULL</default></row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+    </table>
+    <table x="222" y="63" name="modules">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="name" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <comment>Broadcast email | Transactional email | Email automation | Transactional sms | Facebook ads | Landingpage builder</comment>
+        </row>
+        <row name="type" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <comment>broadcast_email | transactional_email | email_automation | transactional_sms | facebook_ads | landingpage_builder</comment>
+        </row>
+        <row name="status" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <default>1</default></row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+        <comment>User module types</comment>
+    </table>
+    <table x="394" y="15" name="user_modules">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="user_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="users" row="id" />
+            <comment>FK to users</comment>
+        </row>
+        <row name="module_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="modules" row="id" />
+            <comment>FK to modules table</comment>
+        </row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+    </table>
+    <table x="337" y="388" name="products">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="name" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+        </row>
+        <row name="description" null="1" autoincrement="0">
+            <datatype>MEDIUMTEXT(255)</datatype>
+            <default>NULL</default></row>
+        <row name="image" null="1" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+            <default>NULL</default></row>
+        <row name="price" null="0" autoincrement="0">
+            <datatype>INT</datatype>
+        </row>
+        <row name="period" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <default>1</default><comment>1: yearly 2: monthly</comment>
+        </row>
+        <row name="status" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <default>1</default></row>
+        <row name="limit" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <comment>if period is 1 -&gt; 1 200 000 , if 2 -&gt; 100 000</comment>
+        </row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <row name="updated_at" null="1" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+            <default>NULL</default></row>
+        <row name="deleted_at" null="1" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+            <default>NULL</default></row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+    </table>
+    <table x="39" y="481" name="product_settings">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="product_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="products" row="id" />
+        </row>
+        <row name="key" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+        </row>
+        <row name="value" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+        </row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+    </table>
+    <table x="63" y="197" name="user_credits">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="user_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="users" row="id" />
+            <comment>FK to users table</comment>
+        </row>
+        <row name="type" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <default>1</default><comment>1: email 2: sms</comment>
+        </row>
+        <row name="period" null="0" autoincrement="0">
+            <datatype>TINYINT(1)</datatype>
+            <default>1</default><comment>1: yearly 2: monthly</comment>
+        </row>
+        <row name="credit" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <comment>1: 1 200 000 for yearly 2: 100 000 for monthly</comment>
+        </row>
+        <row name="created_at" null="0" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+        </row>
+        <row name="updated_at" null="1" autoincrement="0">
+            <datatype>TIMESTAMP</datatype>
+            <default>NULL</default></row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+    </table>
+    <table x="393" y="204" name="integrations">
+        <row name="id" null="0" autoincrement="1">
+            <datatype>INT(11)</datatype>
+        </row>
+        <row name="user_id" null="0" autoincrement="0">
+            <datatype>INT(11)</datatype>
+            <relation table="users" row="id" />
+            <comment>FK to users table</comment>
+        </row>
+        <row name="key" null="0" autoincrement="0">
+            <datatype>VARCHAR(50)</datatype>
+        </row>
+        <row name="value" null="0" autoincrement="0">
+            <datatype>VARCHAR(250)</datatype>
+            <comment>Json array with integration's api_key , access_token etc</comment>
+        </row>
+        <key type="PRIMARY" name="">
+            <part>id</part>
+        </key>
+    </table>
+</sql>

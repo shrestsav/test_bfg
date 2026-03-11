@@ -1,0 +1,35 @@
+Hello :name,
+\n
+\nThis is an email to warn you about your hard bounce rates with Mailvio.
+\nYour hard bounce rates have suddenly increased with more than 50% (with :hardbouncerate% to be exact)!
+\n
+\nWhat to do?
+\n1. Login to https://mailvio.com/login and check your last few broadcasts and automation.
+Make sure that you recognize all broadcasts, and nobody has gotten unauthorized access to your account. If you suspect this has been the cause
+https://app.mailvio.com/forgot-password > change your password immediately and then https://support.kyvio.com > contact support.
+\n
+\n2. Did you recently import a new list?
+\nIf so, double-check if you are operating legally, and these people have all opted in to receive your emails.
+Please note that legal action (including severe fines) will be pursued against bad-actors.
+\n
+\nSecond: remove the whole list then clean it with a service like Neverbounce.
+\n
+\nThird: setup a value-based automation
+\nIn this automation, you quickly segment your new list to subjects they find interesting, and you further filter out
+people who show no engagement at all.
+\n
+\nFourth: Maybe the fourth be with you :)
+\nImport your cleaned list into your new value-based automation.
+\n
+\nRemember, Mailvio is NOT a tool to import 'old lists' or 'cold email' and activate or test out your leads. That will get your Mailvio account suspended real fast!
+\n
+\nWhat happens next?
+\nYour account is now flagged for 'Hard bounce rate issues.' This means our system will check your stats more carefully.
+\n
+You need to improve the stats as soon as possible to put your account back in normal standing; otherwise, your account is in danger of suspension.
+\n
+\nDo you need any help from us?
+\nIf you have any doubts, don't hesitate to contact our support and hit 'reply'.
+\n
+\nAll the best,
+\nMailvio Team

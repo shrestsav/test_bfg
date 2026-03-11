@@ -1,0 +1,6 @@
+FROM nginx:alpine
+
+WORKDIR "/application"
+
+COPY . /application
+

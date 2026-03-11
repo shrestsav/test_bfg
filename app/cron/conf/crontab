@@ -1,0 +1,32 @@
+
+SHELL=/bin/bash
+
+##############################################################################################################################
+# To export env variables in cron scripts, you should source the prepoluated /root/.env in your command using the format below
+# <min> <hour> <day_of_month> <month> <day_of_week> source /root/.env; <command> > /proc/1/fd/1 2>/proc/1/fd/2
+##############################################################################################################################
+
+
+# Cron runs every day to get all cancelled subscription accounts and checks when their subscription ends, will enable after testing
+0 0 * * * root source /.env; cd /application/cron; php /application/cron/DeleteMpzAccountForCancelledSubscription.php mode=full_execution > /proc/1/fd/1 2>/proc/1/fd/2
+
+# This is cron for accounts which are past due and we have not received any IPN about their subscription, will enable after testing
+0 0 * * * root source /.env; cd /application/cron; php /application/cron/DisableMpzAccountForExpiredSubscription.php mode=full_execution > /proc/1/fd/1 2>/proc/1/fd/2
+
+# run every (few) minutes
+*/2 * * * * root source /.env; cd /application/cron; php /application/cron/processIPNs1.php > /proc/1/fd/1 2>/proc/1/fd/2
+
+# Cron runs every 2 minutes, it processes pending mass campaigns to be sent from transpond api
+*/2 * * * * root source /.env; cd /application/cron; php /application/cron/sendMassCampaign.php > /proc/1/fd/1 2>/proc/1/fd/2
+
+# Cron runs every 1 hour, it syncs stats from transpond api for all processed campaigns
+0 * * * * root source /.env; cd /application/cron; php /application/cron/syncTranspondCampaignStats.php > /proc/1/fd/1 2>/proc/1/fd/2
+
+# mailvio v2 cron
+# cron run every hour on the halve hour except between midnight - 2am not at 4am and not at 9am, to check if auth token expired, To renew the token
+30 3,5-8,10-23 * * * root source /.env; cd /application/cron; php /application/cron/reneweAuthToken.php > /proc/1/fd/1 2>/proc/1/fd/2
+
+# daily cron to update email usage in mpz
+5 1 * * * root source /.env; cd /application/cron; php /application/cron/getMpzAccountStats.php > /proc/1/fd/1 2>/proc/1/fd/2
+0 9 * * * root source /.env; cd /application/cron; php /application/cron/qualityAgentMpz.php > /proc/1/fd/1 2>/proc/1/fd/2
+20 4 * * 1 root source /.env; cd /application/cron; php /application/cron/accountIpPoolMPZ.php > /proc/1/fd/1 2>/proc/1/fd/2

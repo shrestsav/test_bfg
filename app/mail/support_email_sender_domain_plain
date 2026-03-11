@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+     Hey Support
+
+     There was an error during user's registration
+
+     The create sender domain for child account has failed
+     Please do the below steps
+
+     1. Login to SIB master account
+     2. find account on email :email
+     3. create a sender domain with domain :domain
+
+     Mailvio dev team
+</body>
+</html>

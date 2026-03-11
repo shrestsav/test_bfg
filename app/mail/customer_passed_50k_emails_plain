@@ -1,0 +1,22 @@
+Hey y'all\n
+\n
+This is your friendly Mailvio app mailer :)\n
+All automatic and all..\n
+\n
+The following customer just passed the magical 50K emails sent for the month and he/she is not on a private IP.\n
+\n
+We've sent him an email to contact support to get his private IP (no mention of price) + warm up service. So give him/her a few days ot reply on his/her own, if not go chase.\n
+\n
+Details:\n
+Customer name: :first_name :last_name\n
+Email: :email\n
+Members since: :member_since\n
+\n
+Products for this user:\n
+:prods\n
+\n
+Email sending stats:\n
+:stats\n
+\n
+Best regards,\n
+Mailvio App\n

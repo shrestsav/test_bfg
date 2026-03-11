@@ -1,0 +1,33 @@
+Hey :name,
+\n
+\nDamien here, Head of Mailvio's Email Deliverability.
+\nThis is the 2nd time we are reaching out about your hard bounce and/or spam rate stats on your Mailvio account.
+\n
+\nHard bounce rate: :hbrateweek% (where 3-5% is high and 1-2% is acceptable)
+\nSpam rate: :spamrateweek% (where 0.1-0.3% is high and &lt; 0.1% is acceptable)
+\n
+\nBecause this is the 2nd time your account is at unacceptable levels, and as mentioned in our last email, your
+account status is now:
+\n
+\nYour account is disabled for 7 days from sending -any- emails.
+\n
+\nBoth hard bounce and spam rate factors weigh very heavy for your domain reputation and our IP reputation. You are not
+only hurting your domain reputation but also negatively impacting other Mailvians, and we can not accept that.
+\n
+\nMust do
+\nIf you want to continue to use Mailvio you are now obligated to do <u>all</u> the following in the next 7 days:
+\n1. Clean your list(s) with a service like Neverbounce
+\n2. Clean your list of people who haven't engaged (opened/clicked) your emails for more than three months
+\n3. Check your email score for each broadcast using email-tester.com
+\n4. Go through our training on improving your emails (your email copy)
+\n5. Use the power of automation to better segment your audience and double your open rates
+\n6. https://support.kyvio.com/portal/kb/articles/how-to-add-spf-dkim-and-dmarc-for-mailvio-increase-in-deliverability > Setup your DKIM, SPF, and DMARC
+\n
+\nNeed 1-on-1 help?
+\nWe have these checks and communicate them direct and transparent to HELP you. The better your stats, the more people read your emails,
+the better your email marketing results (and for many companies, the more revenue you make)!
+\nSo if you need help, just reply to this email and let us know how we can help.
+\n
+\nAll the best,
+\nDamien - Head of deliverability
+\nMailvio.com

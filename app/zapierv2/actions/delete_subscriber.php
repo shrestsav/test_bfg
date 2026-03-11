@@ -1,0 +1,38 @@
+<?php
+/*
+This is used to delete a subscriber(contact) from mpz. Used in Zapier integration.
+*/
+require_once '../../integrations/MPZMail.php';
+require_once '../../includes/helpers.php';
+$config = getConfigs();
+$api_key = strip_tags(trim($_REQUEST['api_key'] ?? ''));
+$post = json_decode(file_get_contents('php://input'),true);
+$email = strip_tags(trim($post['email'] ?? ''));
+if(empty($api_key) || empty($email))
+{
+	header("HTTP/1.0 400");
+	echo "api_key or email missing.\n";
+	exit;
+}
+$data = [
+	'emailAddresses' => [$email]
+];
+try{
+	$mPZMailMain = new \app\integrations\MPZMail($config['mpz_api_url']);
+	$data  = $mPZMailMain->deleteSubscriberByApiKey($api_key, $data);
+} 
+catch(\Exception $e)
+{
+	if (strpos($e->getMessage(), 'Invalid Token') !== false) {
+        header("HTTP/1.0 403");
+        echo "Unauthorized"."\n";
+        exit;
+    }
+	header("HTTP/1.0 400");
+	echo "Mailvio api issue";
+	logError("Mailvio api issue, ".$e->getMessage()."| \n", __FILE__, __LINE__);
+	exit;
+}
+echo json_encode($data);
+exit();
+?>

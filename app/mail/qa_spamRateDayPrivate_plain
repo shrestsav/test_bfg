@@ -1,0 +1,35 @@
+Hello :name,
+\n
+\nThis is an email to warn you about your spam rates with Mailvio.
+\nYour spam rates have suddenly increased with more than 50% (with :spamrate% to be exact)!
+\n
+\nWhat to do?
+\n1. Login to https://mailvio.com/login and check your last few broadcasts and automations.
+Make sure that you recognize all broadcast and nobody has gotten unauthorized access to your account.If you suspect this has been the cause
+https://app.mailvio.com/forgot-password > change your password immediately and then https://support.kyvio.com > contact support.
+\n
+\n2. Did you recently import a new list?
+\nThen first of all double check you are operating legally and these people have all opted in to receive your emails.
+Legal action (including very serious fines) will be pursued against bad-actors.
+\n
+\nSecond: remove the whole list then clean it with a service like unbounce.
+\n
+\nThird: setup a value-based automation
+\nIn this automation you quickly segment your new list to subjects they find interesting and you further filter out
+people who show no engagement at all.
+\n
+\nFourth: Maybe the fourth be with you :)
+\nImport your cleaned list into your new value-based automation.
+\n
+\nRemember Mailvio is NOT a tool to import 'old lists' or 'cold email' and activate or test out your leads. That will
+get your Mailvio account suspended real fast!
+\n
+\nWhat happens next?
+\nBecause you are on a private IP no further action will be taken at this moment and this email is just to warn you.
+It is in your own best interest to take care of your private IP otherwise it will become useless very fast.
+\n
+\nDo you need any help from us?
+\nIf you have any doubts don't hesitate to contact our support and hit 'reply'.
+\n
+\nAll the best,
+\nMailvio Team

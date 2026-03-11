@@ -1,0 +1,24 @@
+Hey :name,
+\n
+\nDamien here, Head of Mailvio's Email Deliverability.
+\nThis is the 3rd time we are reaching out to you about your hard bounce and/or spam rate stats on your Mailvio account.
+\n
+\nHard bounce rate: :hbrateweek% (where 3-5% is high and 1-2% is acceptable)
+\nSpam rate: :spamrateweek% (where 0.1-0.3% is high and &lt; 0.1% is acceptable)
+\n
+\nBecause this is the 3rd  time your account is at unacceptable levels, and as mentioned in our last email, your
+account status is now:
+\n
+\nAccount disabled indefinitely
+\n
+\nBoth hard bounce and spam rate factors weigh very heavy for your domain reputation and our IP reputation. You are not only hurting your domain reputation but also negatively impacting other Mailvians, and we cannot accept that.
+\n
+\nHow can I reactivate my account?
+\n1. Open a https://support.kyvio.com/portal/newticket?departmentId=230009000000006907 > support ticket with your intention to provide proof to reinstate your account
+\n2. Then book a call with Damien: https://www.kyvio.com/book-a-call
+\n3. Show him proof that you have fully executed & implemented -each- item on the todo list we sent you in previous emails
+\n4. Convince him of your intentions to do better from now on and continuously improve your stats. Why? Because it is at his sole discretion to either reactivate your account or not!
+\n
+\nAll the best,
+\nNeil Napier - CEO
+\nMailvio.com

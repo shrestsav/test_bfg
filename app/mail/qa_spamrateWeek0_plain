@@ -1,0 +1,29 @@
+Hey :name,
+\n
+\nThis is an important message from Mailvio about your account status.
+\n
+\nYour hard bounce rate or spam rate is unacceptably high, and immediate action is required.
+\n
+\nHard bounce rate: :hbrateweek% (where 3-5% is high and 1-2% is acceptable)
+\nSpam rate: :spamrateweek% (where 0.1-0.3% is high and &lt; 0.1% is acceptable)
+\n
+\nBecause both hard bounce and spam rate factors weigh very heavy for your domain reputation and our IP reputation, it is crucial you immediately take action to lower these to acceptable levels. 
+\n
+If our quality agent bot detects that these are too high again for the 2nd time, your account will be placed on a 7-day 'time out' where you won't be able to send out any emails at all in order for you to clean out your list and fix your emails.
+\n
+\nTo do:
+\n- Clean your list(s) with a service like Zerobounce
+\n- Clean your list of people who haven't engaged (opened / clicked) your emails for more than three months
+\n- Check your email score for each broadcast using email-tester.com
+\n- Go through our training on improving your emails
+\n- Use the power of automation to better segment your audience and double your open rates
+\n- https://support.kyvio.com/portal/kb/articles/how-to-add-spf-dkim-and-dmarc-for-mailvio-increase-in-deliverability > Setup your DKIM, SPF, and DMARC
+\n
+\nNeed 1-on-1 help?
+\nWe have these checks and communicate them directly (and transparently) to HELP you. The better your stats, the more people read your emails, the better your email marketing results (and for many companies, the more revenue you make)!
+\n
+\nSo if you need any help, reply to this email and let us know how we can help.
+\n
+\nAll the best,
+\nDamien - Head of deliverability
+\nMailvio.com

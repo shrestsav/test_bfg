@@ -1,0 +1,52 @@
+Hi :first_name\n
+\n
+Neil here, the CEO of Mailvio & Kyvio. Just wanted to let you know we are super happy that you decided to join Mailvio!\n
+\n
+This email has your Mailvio login and some other very important information. So please carefully read all and follow instructions to get up and running as fast as possible.\n
+\n
+
+Your Mailvio username: :buyer_email\n
+Your Mailvio password: :password\n
+\n
+What is next?\n
+\n1. [DONE] We have created your Mailvio account for you.
+\n2. [IN PROGRESS] - We are setting up your account
+\n3. [IN PROGRESS] - We are assigning your initial 250 daily email credits.
+\nThis is to show you that account is indeed, active. But you need to take next steps to complete your account
+\n*NOTE; step 2 & 3 are automatic but are processed by a queue based on when your purchase came in so at times of big Mailvio promotions this process take take up to 1-2 hours!
+\nYou will receive an additional email when your account setup is completed.
+\n
+\nOnly start with step 4 AFTER you have received the email that your account setup is completed please
+\n
+4. You need to setup your sender\n
+a. Go to :mailvio_control_center\n
+b. Go to 'Sender Manager'\n
+c. Create your sender\n
+* Note: this must be your business domain. You can NOT use free email (e.g. gmail)\n
+\n
+You can now send your first test campaign, but don't start sending full-on just yet!!\n
+\n
+5. Setup a call with our Head of Delivery\n
+you can book a call with Damien - our Head of Delivery\n
+https://www.kyvio.com/book-a-call\n
+\n Together you will quickly do:
+a. Setup your private IP\n
+b. Setup DKIM & SPF and DMARC\n
+This is super important for best deliverability. We can do this for your or with you!
+c. Discuss & explain strategy for your warm-up period.\n
+Is it a new domain? Have you used it before for sending emails?\n
+How was your open rate / spam / bounce rate before? Mailvio has a feature to help you get through the warm-up period, so make sure to use this.
+\n
+6. Do your warm-up period\n
+Depending on your domain reputation the warm up period is 2 up to 12 weeks.\n
+Make sure you discuss this carefully with Damien!.\n
+\n
+7. All done; we will unlock 10.000 email credits per day now.\n
+Then based on your email performance stats this number will go up without limits!\n
+\n
+Note; if your email stats are bad the number can also go down.
+\n
+Enjoy Mailvio!\n
+\n
+All the best,\n
+Neil Napier & the whole Mailvio Team\n

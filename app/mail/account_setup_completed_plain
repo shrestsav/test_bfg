@@ -1,0 +1,45 @@
+Hey :first_name
+\nCongratulations your Mailvio account setup is completed. Everything is set and you can now continue with step 4 of the setup.
+\n
+\nWhat is next?
+\n1. [DONE] We have created your Mailvio account for you.
+\n2. [DONE] We are setting up your account
+\n3. [DONE] We are assigning your initial 250 daily email credits.
+\nThis is to show you that account is indeed, active. But you need to take next steps to complete your account
+\n
+\n4. You need to setup your sender
+\na. Go to :mailvio_control_center
+\nb. Go to 'Sender Manager'
+\nc. Create your sender
+\n* Note: this must be your business domain. You can NOT use free email (e.g. gmail)
+\n
+\nYou can now send your first test campaign to take a look at Mailvio, but don't start sending full-on just yet!!
+\n
+\n5. Set yourself up for BEST deliverability
+\nNote; this step is not obligatory but we very strongly recommend it. This makes a huge difference for your deliverability and thus your reputation.
+\n
+\na. Go to :mailvio_control_center
+\nb. Go to 'Sender Verification'
+\nc. Setup your DKIM, SPF and DMARC
+\n* If you need more help check https://support.kyvio.com/portal/kb/articles/how-to-add-spf-dkim-and-dmarc-for-mailvio-increase-in-deliverability - this help article with step-by-step instructions</a>. If you still have issues just contact our support via the same page and we'll help you out!
+\n
+\n6. Plan & Start your warm-up period
+\nThis is absolutely critical to do right or you can ruin your (domain) reputation.
+\n
+\na. In your first day send 30-50 emails to your MOST active subscribers
+\nb. In the next 6 days grow the number of emails you send (to unique subscribers) slowly by adding like 20-30 subscribers per day
+\nNote: yes we know that is slow but that first week is very important to go slow AND consistent so please do try to send something of value EVERY day.
+\nc. After the first week you will be assigned your next IP pool. The better you did in your first week of sending the better your pool will be!
+\nBy now, based on your stats, you should already have around 800 email credits per day easily and you can start ramping it up a bit faster growing by:
+\n20% - 40% - 60% (of the number of subscribers from your last campaign).
+\n\nMailvio has a feature to help you get through the warm-up period, so make sure to use this.
+\nCheck out https://support.kyvio.com/portal/kb/articles/dedicated-ip-warmup - it was made for people who have their own dedicated IP but it works the same for your domain warm up!
+\n\nPlease remember
+\n- Depending on your domain reputation the warm up period should be 2 up to 12 weeks.
+\n- Consistency of sending is more important that numbers. So if you MUST start with a bit higher numbers as suggested that is ok as long as you do that consistently. Sending 1500 emails 1 day and then 300 next day and then 800 the next is BAD.
+\n- Focus on value based emails using Automations and automatically segment people quickly and focus on staying > 15% open rates, < 0.1% spam rate and < 0.2% hard bounce.
+\n- Your daily email credits will go UP and DOWN based on your stats. People with own dedicated IP have a little less strict rules
+\n- Last but not least - if you have any doubts contact our support they are ready to help you!
+\n
+\nAll the best,
+\nMailvio Team

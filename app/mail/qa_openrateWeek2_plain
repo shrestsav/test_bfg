@@ -1,0 +1,25 @@
+Hello :name,
+\n
+\nMy name is Damien, and I'm Mailvio's head of deliverability.
+\nWe've sent you two previous emails about your open rates not being good enough. I hope you followed our advice, and you just haven't been able to make a significant change.
+\n
+\nI am reaching out to ask a simple question: Can I help you?
+\n
+\nJust hit the reply button and let me know.
+\n
+\nIf your stats do not improve; our system will automatically put your account on a 'time-out' of 7 days in which you -must- follow all our advice to improve your stats. After the time-out period, you will get one last chance to prove you have improved, and otherwise, your account will be suspended.
+\n
+\nYour average open rate from last week is currently :openrateweek%.
+\nThis low open rate is hurting your reputation, and because you are on a shared IP, it also affects other Mailvians.
+\n
+\n<strong>What to do</strong>
+\n- Clean your list(s) with a service like ZeroBounce
+\n- Clean your list of people who haven't engaged (opened/clicked) your emails for more than three months
+\n- Check your email score for each broadcast using email-tester.com
+\n- Go through our training on improving your emails
+\n- Use the power of automation to better segment your audience and double your open rates
+\n- <a href="https://support.kyvio.com/portal/kb/articles/how-to-add-spf-dkim-and-dmarc-for-mailvio-increase-in-deliverability">Setup your DKIM, SPF and DMARC</a>
+\n
+\n
+\nAll the best,
+\nDamien - Mailvio Head of Deliverability
